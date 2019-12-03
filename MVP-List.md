@@ -23,9 +23,9 @@ Pictur is a webapp for sharing your favorite images and gifs.  Upvote what you l
 * Posts can be tagged when created or edited
 * Posts can be viewed by tag
 
-## 6. Likes
-* Users can like comments and posts if they are logged in
-* The count of likes is displayed on each post and comment
-* Users have a total point score based on the sum of their post scores
+## 6. Votes
+* Users can upvote (+1) or downvote (-1) posts and comments if they are logged in
+* The number of upvotes and downvotes is displayed on each post and comment
+* Users have a total point score based on the sum of their net total post scores
 
 ## 7. Production README
