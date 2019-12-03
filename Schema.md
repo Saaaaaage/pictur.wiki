@@ -29,6 +29,7 @@
 * `user_id` references `users`
 * `storage_id` - how to reference active storage files??
 * index on `user_id`
+* index on `storage_id`
 
 ## active_storage_blobs???
 
@@ -45,9 +46,11 @@
 | value        | integer   | not null                                 |
 | created_at   | datetime  | not null                                 |
 | updated_at   | datetime  | not null                                 |
+* `user_id` references `users`
 * index on `user_id`
 * index on `[:user_id, :votable_id, :votable_type], unique: true`
 * `t.references :votable, polymorphic: true`
+* `votable` references `posts` or `comments`
 
 ## tags
 
@@ -68,6 +71,24 @@
 | tag_id      | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-* `post_id` references `post`
-* `tag_id` references `tag`
+* `post_id` references `posts`
+* `tag_id` references `tags`
 * index on `[:post_id, :tag_id], unique: true`
+
+## comments
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| post_id     | integer   | not null, indexed, foreign key |
+| parent_id   | integer   | indexed, foreign key           |
+| body        | text      |                                |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+* `user_id` references `users`
+* `post_id` references `posts`
+* `parent_id` references `comments`
+* index on `user_id`
+* index on `post_id`
+* index on `parent_id`
