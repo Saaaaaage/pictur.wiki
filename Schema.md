@@ -22,8 +22,36 @@
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
 | title       | string    | not null                       |
-| description | text      |                                |
+| status      | string    | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+* `user_id` references `users`
+* index on `user_id`
+
+## post_uploads
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| post_id     | integer   | not null, indexed, foreign key |
+| upload_id   | integer   | not null, indexed, foreign key |
+| order       | integer   | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+* `post_id` references `posts`
+* `upload_id` references `uploads`
+* index on `post_id`
+* index on `upload_id`
+
+## uploads
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
 | storage_id  | integer   | not null, indexed, foreign key |
+| file_name   | string    | not null                       |
+| description | text      |                                |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 * `user_id` references `users`
