@@ -14,7 +14,17 @@
 
 ## posts
 
-## likes
+## votes
+
+| column name  | data type | details                                  |
+|--------------|-----------|------------------------------------------|
+| id           | integer   | not null, primary key                    |
+| user_id      | integer   | not null, indexed, foreign key           |
+| votable_id   | integer   | not null, indexed, composite foreign key |
+| votable_type | string    | not null, indexed, composite foreign key |
+| value        | integer   | not null                                 |
+| created_at   | datetime  | not null                                 |
+| updated_at   | datetime  | not null                                 |
 
 ## tags
 
