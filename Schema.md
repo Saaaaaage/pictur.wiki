@@ -11,6 +11,9 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
 ## posts
 
@@ -23,6 +26,9 @@
 | storage_id  | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+* `user_id` references `users`
+* `storage_id` - how to reference active storage files??
+* index on `user_id`
 
 ## active_storage_blobs???
 
@@ -39,6 +45,9 @@
 | value        | integer   | not null                                 |
 | created_at   | datetime  | not null                                 |
 | updated_at   | datetime  | not null                                 |
+* index on `user_id`
+* index on `[:user_id, :votable_id, :votable_type], unique: true`
+* `t.references :votable, polymorphic: true`
 
 ## tags
 
@@ -48,6 +57,7 @@
 | name        | string    | not null, indexed, unique |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
+* index on `name, unique: true`
 
 ## post_tags
 
@@ -58,3 +68,6 @@
 | tag_id      | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+* `post_id` references `post`
+* `tag_id` references `tag`
+* index on `[:post_id, :tag_id], unique: true`
