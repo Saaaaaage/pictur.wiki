@@ -6,27 +6,27 @@
         id: 1,
         title: "My rad cat",
         user_id: 100,
-		upvotes: 92843,
-		downvotes: 87,
-		uploads: [50, 51],
-		tags: [1, 2, 3],
-		views: 8273459028,
-		current_users_vote: 1, <------?????
-		comments: [30, 31]
-		created_at: 1092387410239
+	upvotes: 92843,
+	downvotes: 87,
+	uploads: [50, 51],
+	tags: [1, 2, 3],
+	views: 8273459028,
+	current_users_vote: 1, <------?????
+	comments: [30, 31]
+	created_at: 1092387410239
       },
       2: {
         id: 2,
         title: "My other rad cat",
         user_id: 100,
-		upvotes: 5,
-		downvotes: 245,
-		uploads: [51], <----- images can be uploaded to multiple posts
-		tags: [3],
-		views: 34568,
-		current_users_vote: -1, <--------??????
-		comments: []
-		created_at: 23467324783
+	upvotes: 5,
+	downvotes: 245,
+	uploads: [51], <----- images can be uploaded to multiple posts
+	tags: [3],
+	views: 34568,
+	current_users_vote: -1, <--------??????
+	comments: []
+	created_at: 23467324783
       }
     },
 	comments: {
