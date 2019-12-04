@@ -1,3 +1,4 @@
+```
 {
   entities: {
     posts: {
@@ -112,3 +113,4 @@
   },
   session: { currentUserId: 100 }
 }
+```
