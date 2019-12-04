@@ -29,7 +29,7 @@
 	created_at: 23467324783
       }
     },
-	comments: {
+    comments: {
 	  30: {
 		id: 30,
 		body: "This is a top level comment",
@@ -58,49 +58,49 @@
         id: 100,
         username: "jimmothy",
         posts: [1,2],
-		comments: [31],
-		uploads: [50, 51]
+	comments: [31],
+	uploads: [50, 51]
       },
       101: {
         id: 25,
         username: "susanathan",
         posts: [],
-		comments: [30],
-		uploads: [52] <----- images can be uploaded without posting, and posted later
+	comments: [30],
+	uploads: [52] <----- images can be uploaded without posting, and posted later
       }
     },
     uploads: {
       50: {
         id: 50,
-		path: "some/kinda/asset/path",
-		description: "Sleeping in the sun"
+	path: "some/kinda/asset/path",
+	description: "Sleeping in the sun"
       },
       51: {
         id: 51,
-		path: "some/kinda/asset/path2",
-		description: "This is a repost"
+	path: "some/kinda/asset/path2",
+	description: "This is a repost"
       },
       52: {
         id: 52,
-		path: "some/kinda/asset/path3",
-		description: "A hidden post!"
+	path: "some/kinda/asset/path3",
+	description: "A hidden post!"
       },
     },
-	tags: {
+    tags: {
 	  1: {
 	    id: 1,
-		name: "aww",
-		posts: [1]
+	    name: "aww",
+	    posts: [1]
 	  },
 	  2: {
 	    id: 2,
-		name: "cat",
-		posts: [1]
+	    name: "cat",
+	    posts: [1]
 	  },
 	  3: {
 	    id: 3,
-		name: "adopted",
-		posts: [1, 2]
+            name: "adopted",
+            posts: [1, 2]
 	  }
 	}
   },
@@ -108,7 +108,7 @@
     loading: false
   },
   errors: {
-	postForm: ["Title cannot be blank"],
+    postForm: ["Title cannot be blank"],
     login: ["Incorrect username/password combination"]
   },
   session: { currentUserId: 100 }
