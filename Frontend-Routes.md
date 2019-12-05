@@ -3,7 +3,7 @@
 * Root
   * App
     * Nav
-    * `Main`
+    * `Main` <--- page stuff
     * Footer
 
 # Routes
@@ -29,10 +29,12 @@
   * `CommentForm`
   * `CommentIndex`
     * `EmbeddedCommentForm`
+* `/upload`
+  * `UploadModal`
 ## Auth
 * `/login`
-  * Login Form
+  * `LoginForm`
 * `/register`
-  * Register Form
+  * `RegisterForm`
 * `/logout`
-  * API Logout
+  * Fire API Logout
