@@ -38,6 +38,10 @@ Getting votes comes along with getting posts
 
 Global tags cannot be deleted (though they can be added/removed from the DB).  Tag creation happens on the backend.
 
+## `uploads`
+* ???
+
 # Uncertainty:
 * Viewing a user profile and seeing their posts - should happen through `/users` or `/posts`? Same for tags and comments.
 * Can a polymorphic relationship really be used like that in the URL for votes?
+* Everything about uploading files
