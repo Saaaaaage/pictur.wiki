@@ -111,7 +111,7 @@
 | user_id     | integer   | not null, indexed, foreign key |
 | post_id     | integer   | not null, indexed, foreign key |
 | parent_id   | integer   | indexed, foreign key           |
-| body        | text      |                                |
+| body        | text      | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 * `user_id` references `users`
