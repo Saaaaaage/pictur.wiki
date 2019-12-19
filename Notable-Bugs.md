@@ -1,4 +1,8 @@
+Bug: Comments displayed on the Post Show page would persist when browsing to a different Post Show page, adding the previous comments to the current Post's comments.
 
+Resolution: Debugging uncovered that while the post attributes were swapped out on page change, the comments on those posts were not being swapped out.  However, attempting to clear comments would cause errors on page load as components would try to render the cleared comments.  Further digging showed that there were two thunk actions (fetch post and fetch comments) firing during page load that would hit the same reducer action.  Removing fetch comments consolidated state truth down to a single stream and resolved the issue.
+
+***
 
 Bug: The last tag on a post could not be deleted.  If multiple tags were deleted quickly and the last tag was deleted in that group of quick deletions, none would be deleted.
 
